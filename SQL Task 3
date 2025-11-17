@@ -1,0 +1,110 @@
+Basic SELECT Queries :
+
+-- 1. Select all columns
+SELECT *
+FROM Employees;
+
+-- 2. Select specific columns
+SELECT first_name, last_name, department, salary
+FROM Employees;
+
+-- 3. Select employees from a specific department
+SELECT *
+FROM Employees
+WHERE department = 'IT';
+
+-- 4. Select employees earning more than a certain amount
+SELECT first_name, last_name, salary
+FROM Employees
+WHERE salary > 55000;
+
+
+
+Using WHERE with AND / OR :
+
+
+-- 5. Employees in Finance OR IT
+SELECT *
+FROM Employees
+WHERE department = 'Finance'
+   OR department = 'IT';
+
+-- 6. Employees in Marketing AND salary above 50000
+SELECT *
+FROM Employees
+WHERE department = 'Marketing'
+  AND salary > 50000;
+
+
+Using LIKE :
+
+
+
+-- 7. Employees whose first name starts with 'S'
+SELECT *
+FROM Employees
+WHERE first_name LIKE 'S%';
+
+-- 8. Emails ending with "gmail.com"
+SELECT *
+FROM Employees
+WHERE email LIKE '%gmail.com';
+
+
+
+Using BETWEEN :
+
+
+-- 9. Employees with salaries between 50k and 70k
+SELECT *
+FROM Employees
+WHERE salary BETWEEN 50000 AND 70000;
+
+
+
+
+ORDER BY :
+
+
+-- 10. Sort by salary descending (highest first)
+SELECT first_name, last_name, salary
+FROM Employees
+ORDER BY salary DESC;
+
+-- 11. Sort alphabetically by last name
+SELECT *
+FROM Employees
+ORDER BY last_name ASC;
+
+
+
+
+LIMIT :
+
+
+-- 12. Top 2 highest-paid employees
+SELECT first_name, last_name, salary
+FROM Employees
+ORDER BY salary DESC
+LIMIT 2;
+
+-- 13. First 3 employees in the table
+SELECT *
+FROM Employees
+LIMIT 3;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
